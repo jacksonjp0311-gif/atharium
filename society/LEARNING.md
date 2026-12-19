@@ -2,9 +2,9 @@
 
 Recursive: each cycle proposes one closed-set mutation, measures against the claim map on the measurement set, and keeps only when trial beats baseline *and* twin control does not lead *and* Oracle does not kill. Optional hold-out check at accept time.
 
-- Outcomes recorded: **140**
+- Outcomes recorded: **143**
 - Kept: **1**
-- Reverted: **139**
+- Reverted: **142**
 
 Fitness alone never decides. Verifier stays outside the mutation set. Human authorize still required for durable accepts.
 
